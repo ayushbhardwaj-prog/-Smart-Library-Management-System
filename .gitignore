@@ -9,3 +9,6 @@ venv/
 .coverage
 .DS_Store
 Thumbs.db
+# data/library.db is intentionally not ignored; only commit a clean sample database.
+
+data/library.db

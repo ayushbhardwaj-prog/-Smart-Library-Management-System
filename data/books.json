@@ -1,0 +1,602 @@
+[
+  {
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "type": "ebook",
+    "category": "Programming"
+  },
+  {
+    "title": "Fluent Python",
+    "author": "Luciano Ramalho",
+    "type": "printed",
+    "category": "Programming"
+  },
+  {
+    "title": "Effective Java",
+    "author": "Joshua Bloch",
+    "type": "ebook",
+    "category": "Programming"
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "type": "printed",
+    "category": "Programming"
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "David Thomas and Andrew Hunt",
+    "type": "ebook",
+    "category": "Programming"
+  },
+  {
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "type": "printed",
+    "category": "Programming"
+  },
+  {
+    "title": "Learning Go",
+    "author": "Jon Bodner",
+    "type": "ebook",
+    "category": "Programming"
+  },
+  {
+    "title": "C Programming Language",
+    "author": "Brian W. Kernighan and Dennis M. Ritchie",
+    "type": "printed",
+    "category": "Programming"
+  },
+  {
+    "title": "Head First Design Patterns",
+    "author": "Eric Freeman and Elisabeth Robson",
+    "type": "ebook",
+    "category": "Programming"
+  },
+  {
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "type": "printed",
+    "category": "Programming"
+  },
+  {
+    "title": "Operating System Concepts",
+    "author": "Abraham Silberschatz, Peter B. Galvin, and Greg Gagne",
+    "type": "ebook",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Computer Networks",
+    "author": "Andrew S. Tanenbaum and David J. Wetherall",
+    "type": "printed",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Computer Organization and Design",
+    "author": "David A. Patterson and John L. Hennessy",
+    "type": "ebook",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein",
+    "type": "printed",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz, Henry F. Korth, and S. Sudarshan",
+    "type": "ebook",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Computer Science Distilled",
+    "author": "Wladston Ferreira Filho",
+    "type": "printed",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Structure and Interpretation of Computer Programs",
+    "author": "Harold Abelson and Gerald Jay Sussman",
+    "type": "ebook",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Compilers: Principles, Techniques, and Tools",
+    "author": "Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman",
+    "type": "printed",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "James F. Kurose and Keith W. Ross",
+    "type": "ebook",
+    "category": "Computer Science"
+  },
+  {
+    "title": "The Art of Computer Programming",
+    "author": "Donald E. Knuth",
+    "type": "printed",
+    "category": "Computer Science"
+  },
+  {
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell and Peter Norvig",
+    "type": "ebook",
+    "category": "AI"
+  },
+  {
+    "title": "Deep Learning",
+    "author": "Ian Goodfellow, Yoshua Bengio, and Aaron Courville",
+    "type": "printed",
+    "category": "AI"
+  },
+  {
+    "title": "Hands-On Machine Learning",
+    "author": "Aur?lien G?ron",
+    "type": "ebook",
+    "category": "AI"
+  },
+  {
+    "title": "Pattern Recognition and Machine Learning",
+    "author": "Christopher M. Bishop",
+    "type": "printed",
+    "category": "AI"
+  },
+  {
+    "title": "Human Compatible",
+    "author": "Stuart Russell",
+    "type": "ebook",
+    "category": "AI"
+  },
+  {
+    "title": "The Alignment Problem",
+    "author": "Brian Christian",
+    "type": "printed",
+    "category": "AI"
+  },
+  {
+    "title": "Natural Language Processing with Python",
+    "author": "Steven Bird, Ewan Klein, and Edward Loper",
+    "type": "ebook",
+    "category": "AI"
+  },
+  {
+    "title": "Reinforcement Learning: An Introduction",
+    "author": "Richard S. Sutton and Andrew G. Barto",
+    "type": "printed",
+    "category": "AI"
+  },
+  {
+    "title": "Machine Learning Yearning",
+    "author": "Andrew Ng",
+    "type": "ebook",
+    "category": "AI"
+  },
+  {
+    "title": "AI Superpowers",
+    "author": "Kai-Fu Lee",
+    "type": "printed",
+    "category": "AI"
+  },
+  {
+    "title": "Data Science from Scratch",
+    "author": "Joel Grus",
+    "type": "ebook",
+    "category": "Data Science"
+  },
+  {
+    "title": "Practical Statistics for Data Scientists",
+    "author": "Peter Bruce, Andrew Bruce, and Peter Gedeck",
+    "type": "printed",
+    "category": "Data Science"
+  },
+  {
+    "title": "The Data Warehouse Toolkit",
+    "author": "Ralph Kimball and Margy Ross",
+    "type": "ebook",
+    "category": "Data Science"
+  },
+  {
+    "title": "Storytelling with Data",
+    "author": "Cole Nussbaumer Knaflic",
+    "type": "printed",
+    "category": "Data Science"
+  },
+  {
+    "title": "Python for Data Analysis",
+    "author": "Wes McKinney",
+    "type": "ebook",
+    "category": "Data Science"
+  },
+  {
+    "title": "R for Data Science",
+    "author": "Hadley Wickham and Garrett Grolemund",
+    "type": "printed",
+    "category": "Data Science"
+  },
+  {
+    "title": "Mining of Massive Datasets",
+    "author": "Jure Leskovec, Anand Rajaraman, and Jeffrey D. Ullman",
+    "type": "ebook",
+    "category": "Data Science"
+  },
+  {
+    "title": "Data Visualization: A Practical Introduction",
+    "author": "Kieran Healy",
+    "type": "printed",
+    "category": "Data Science"
+  },
+  {
+    "title": "Feature Engineering for Machine Learning",
+    "author": "Alice Zheng and Amanda Casari",
+    "type": "ebook",
+    "category": "Data Science"
+  },
+  {
+    "title": "The Data Science Handbook",
+    "author": "Field Cady",
+    "type": "printed",
+    "category": "Data Science"
+  },
+  {
+    "title": "A Brief History of Mathematics",
+    "author": "Marcus du Sautoy",
+    "type": "ebook",
+    "category": "Mathematics"
+  },
+  {
+    "title": "The Princeton Companion to Mathematics",
+    "author": "Timothy Gowers",
+    "type": "printed",
+    "category": "Mathematics"
+  },
+  {
+    "title": "How to Solve It",
+    "author": "George P?lya",
+    "type": "ebook",
+    "category": "Mathematics"
+  },
+  {
+    "title": "Introduction to Linear Algebra",
+    "author": "Gilbert Strang",
+    "type": "printed",
+    "category": "Mathematics"
+  },
+  {
+    "title": "Calculus",
+    "author": "James Stewart",
+    "type": "ebook",
+    "category": "Mathematics"
+  },
+  {
+    "title": "Discrete Mathematics and Its Applications",
+    "author": "Kenneth H. Rosen",
+    "type": "printed",
+    "category": "Mathematics"
+  },
+  {
+    "title": "G?del, Escher, Bach",
+    "author": "Douglas Hofstadter",
+    "type": "ebook",
+    "category": "Mathematics"
+  },
+  {
+    "title": "The Joy of x",
+    "author": "Steven Strogatz",
+    "type": "printed",
+    "category": "Mathematics"
+  },
+  {
+    "title": "Proofs: A Long-Form Mathematics Textbook",
+    "author": "Jay Cummings",
+    "type": "ebook",
+    "category": "Mathematics"
+  },
+  {
+    "title": "An Introduction to Probability Theory",
+    "author": "William Feller",
+    "type": "printed",
+    "category": "Mathematics"
+  },
+  {
+    "title": "The Art of Electronics",
+    "author": "Paul Horowitz and Winfield Hill",
+    "type": "ebook",
+    "category": "Engineering"
+  },
+  {
+    "title": "Engineering Mechanics: Statics",
+    "author": "Russell C. Hibbeler",
+    "type": "printed",
+    "category": "Engineering"
+  },
+  {
+    "title": "Introduction to Robotics",
+    "author": "John J. Craig",
+    "type": "ebook",
+    "category": "Engineering"
+  },
+  {
+    "title": "Signals and Systems",
+    "author": "Alan V. Oppenheim and Alan S. Willsky",
+    "type": "printed",
+    "category": "Engineering"
+  },
+  {
+    "title": "Materials Science and Engineering",
+    "author": "William D. Callister Jr. and David G. Rethwisch",
+    "type": "ebook",
+    "category": "Engineering"
+  },
+  {
+    "title": "Fundamentals of Electric Circuits",
+    "author": "Charles K. Alexander and Matthew N. O. Sadiku",
+    "type": "printed",
+    "category": "Engineering"
+  },
+  {
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "type": "ebook",
+    "category": "Engineering"
+  },
+  {
+    "title": "Engineering in the Modern World",
+    "author": "J. A. Kuljanin",
+    "type": "printed",
+    "category": "Engineering"
+  },
+  {
+    "title": "Fluid Mechanics",
+    "author": "Frank M. White",
+    "type": "ebook",
+    "category": "Engineering"
+  },
+  {
+    "title": "Sustainable Energy Systems",
+    "author": "G. Boyle",
+    "type": "printed",
+    "category": "Engineering"
+  },
+  {
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "type": "ebook",
+    "category": "Business"
+  },
+  {
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "type": "printed",
+    "category": "Business"
+  },
+  {
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "type": "ebook",
+    "category": "Business"
+  },
+  {
+    "title": "The Personal MBA",
+    "author": "Josh Kaufman",
+    "type": "printed",
+    "category": "Business"
+  },
+  {
+    "title": "Measure What Matters",
+    "author": "John Doerr",
+    "type": "ebook",
+    "category": "Business"
+  },
+  {
+    "title": "The Innovator's Dilemma",
+    "author": "Clayton M. Christensen",
+    "type": "printed",
+    "category": "Business"
+  },
+  {
+    "title": "Principles",
+    "author": "Ray Dalio",
+    "type": "ebook",
+    "category": "Business"
+  },
+  {
+    "title": "The Goal",
+    "author": "Eliyahu M. Goldratt",
+    "type": "printed",
+    "category": "Business"
+  },
+  {
+    "title": "Zero to One",
+    "author": "Peter Thiel and Blake Masters",
+    "type": "ebook",
+    "category": "Business"
+  },
+  {
+    "title": "Business Model Generation",
+    "author": "Alexander Osterwalder and Yves Pigneur",
+    "type": "printed",
+    "category": "Business"
+  },
+  {
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "type": "ebook",
+    "category": "Science"
+  },
+  {
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "type": "printed",
+    "category": "Science"
+  },
+  {
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "type": "ebook",
+    "category": "Science"
+  },
+  {
+    "title": "The Gene: An Intimate History",
+    "author": "Siddhartha Mukherjee",
+    "type": "printed",
+    "category": "Science"
+  },
+  {
+    "title": "The Origin of Species",
+    "author": "Charles Darwin",
+    "type": "ebook",
+    "category": "Science"
+  },
+  {
+    "title": "The Elegant Universe",
+    "author": "Brian Greene",
+    "type": "printed",
+    "category": "Science"
+  },
+  {
+    "title": "Silent Spring",
+    "author": "Rachel Carson",
+    "type": "ebook",
+    "category": "Science"
+  },
+  {
+    "title": "The Body",
+    "author": "Bill Bryson",
+    "type": "printed",
+    "category": "Science"
+  },
+  {
+    "title": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "type": "ebook",
+    "category": "Science"
+  },
+  {
+    "title": "Astrophysics for People in a Hurry",
+    "author": "Neil deGrasse Tyson",
+    "type": "printed",
+    "category": "Science"
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "type": "ebook",
+    "category": "Literature"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "type": "printed",
+    "category": "Literature"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "type": "ebook",
+    "category": "Literature"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "type": "printed",
+    "category": "Literature"
+  },
+  {
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel Garc?a M?rquez",
+    "type": "ebook",
+    "category": "Literature"
+  },
+  {
+    "title": "Jane Eyre",
+    "author": "Charlotte Bront?",
+    "type": "printed",
+    "category": "Literature"
+  },
+  {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "type": "ebook",
+    "category": "Literature"
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "type": "printed",
+    "category": "Literature"
+  },
+  {
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "type": "ebook",
+    "category": "Literature"
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "type": "printed",
+    "category": "Literature"
+  },
+  {
+    "title": "The Innovators",
+    "author": "Walter Isaacson",
+    "type": "ebook",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "Where Wizards Stay Up Late",
+    "author": "Katie Hafner and Matthew Lyon",
+    "type": "printed",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "The Code Book",
+    "author": "Simon Singh",
+    "type": "ebook",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "The Soul of a New Machine",
+    "author": "Tracy Kidder",
+    "type": "printed",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "The Information",
+    "author": "James Gleick",
+    "type": "ebook",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "Algorithms to Live By",
+    "author": "Brian Christian and Tom Griffiths",
+    "type": "printed",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "Weapons of Math Destruction",
+    "author": "Cathy O?Neil",
+    "type": "ebook",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "The Second Machine Age",
+    "author": "Erik Brynjolfsson and Andrew McAfee",
+    "type": "printed",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "The Phoenix Project",
+    "author": "Gene Kim, Kevin Behr, and George Spafford",
+    "type": "ebook",
+    "category": "Technology and Society"
+  },
+  {
+    "title": "The Mythical Man-Month",
+    "author": "Frederick P. Brooks Jr.",
+    "type": "printed",
+    "category": "Technology and Society"
+  }
+]
